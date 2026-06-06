@@ -1,0 +1,6 @@
+{
+  "name": "Zenith",
+  "description": "AI Studio Zenith - Công cụ kiến tạo thế giới, câu chuyện, bang phái và bản đồ tương tác thông minh.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
